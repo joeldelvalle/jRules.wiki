@@ -1,0 +1,1 @@
+**jRules** is a framework to execute rules or a group of rules before specific call method. The principal objective of this development is validate the parameters of signature method in easy and simple way, using annotations.

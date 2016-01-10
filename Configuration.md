@@ -2,11 +2,11 @@
 
 Add the context param and listener
 
-`<context-param>
-	<param-name>
-	     contextConfigLocation
-	</param-name>
-	<param-value>
+`<context-param>`
+	`<param-name>`
+	     `contextConfigLocation`
+	`</param-name>`
+	`<param-value>`
 		classpath*:ar/com/jrules/core/config/jRulesConfig.xml
         </param-value>
 </context-param>

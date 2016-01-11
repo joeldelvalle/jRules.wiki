@@ -11,4 +11,15 @@ Add the context param and listener
 	classpath*:ar/com/jrules/core/config/jRulesConfig.xml
    </param-value>
 </context-param>
+<listener>
+   <listener-class>
+	org.springframework.web.context.ContextLoaderListener
+   </listener-class>
+</listener>
+
+<listener>
+  <listener-class>
+	ar.com.jrules.core.listener.JRuleListener
+   </listener-class>
+</listener>
 ```

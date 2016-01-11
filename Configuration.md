@@ -2,7 +2,7 @@
 
 Add the context param and listener
 
-```python
-params = {'access_token' : meli.access_token}
-response = meli.get(path="/users/me", params=params)
+```xml
+<context-param>
+</context-param>
 ```

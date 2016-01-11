@@ -2,5 +2,7 @@
 
 Add the context param and listener
 
-`<context-param>
-     <param-name>`
+```python
+params = {'access_token' : meli.access_token}
+response = meli.get(path="/users/me", params=params)
+```

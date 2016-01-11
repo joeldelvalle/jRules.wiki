@@ -6,5 +6,5 @@ Welcome to jRules wiki
 
 ***
 [Documentation](https://github.com/joeldelvalle/jRules/wiki/Documentation)
-* [https://github.com/joeldelvalle/jRules/wiki/Configuration](Configuration)
+* [Configuration](https://github.com/joeldelvalle/jRules/wiki/Configuration)
 * Components

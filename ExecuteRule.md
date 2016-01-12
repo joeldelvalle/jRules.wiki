@@ -1,1 +1,1 @@
-public @interface ExecuteRule
+Use this annotation to mark a method to execute rules or group of rules before method execution

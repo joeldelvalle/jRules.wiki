@@ -14,6 +14,6 @@ Specifies the order of a rule
 ```java
 public abstract RuleResponse execute(JRuleEvaluateParameters param) throws JRuleException
 ```
-Principal rule method, develop here any logic for your business rule.
+Principal rule method, develop here any logic of your business rule.
 This method received a [JRuleEvaluateParameters](https://github.com/joeldelvalle/jRules/wiki/JRuleEvaluateParameters)
-and need to return a [RuleResponse](https://github.com/joeldelvalle/jRules/wiki/RuleResponse)
+and need return a [RuleResponse](https://github.com/joeldelvalle/jRules/wiki/RuleResponse)

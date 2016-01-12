@@ -1,5 +1,5 @@
 ##### Abstract Method
 
-´´´java
+```java
 public abstract int getRuleOrder()
-´´´
+```
